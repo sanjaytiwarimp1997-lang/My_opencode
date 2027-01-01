@@ -1,0 +1,26 @@
+ffconcat version 1.0
+file 'images/001.png'
+duration 5.000
+file 'images/002.png'
+duration 5.000
+file 'images/003.png'
+duration 5.000
+file 'images/004.png'
+duration 5.000
+file 'images/005.png'
+duration 5.000
+file 'images/006.png'
+duration 5.000
+file 'images/007.png'
+duration 5.000
+file 'images/008.png'
+duration 5.000
+file 'images/009.png'
+duration 5.000
+file 'images/010.png'
+duration 5.000
+file 'images/011.png'
+duration 5.000
+file 'images/012.png'
+duration 5.000
+file 'images/012.png'

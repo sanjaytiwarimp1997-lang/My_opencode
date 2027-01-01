@@ -1,0 +1,13 @@
+Timecode,Marcus_Marker,Visual_Type,Motion_Cue,Map_Cue,visual_tier,SFX_Cue
+00:00-00:05,H01,2D Scene,Slow push toward skyline,South Asia zoom to Dhaka; date [VERIFY] against Instrument of Surrender,RECREATION_2D,Subtle ambience only; keep VO clear and duck BGM manually in CapCut; no auto-duck or auto-download.
+00:05-00:10,M02,Map Animation,Gentle zoom to river,Locate Meghna relative to Dhaka; schematic,RECREATION_2D,Restrained map whoosh at transition; manually duck BGM under VO in CapCut; no auto-duck or auto-download.
+00:10-00:15,2D03,2D Scene,Parallax across river layers,Meghna banks and Dhaka direction,RECREATION_2D,Subtle ambience only; keep VO clear and duck BGM manually in CapCut; no auto-duck or auto-download.
+00:15-00:20,H04,2D Scene,Slow overhead push,Meghna crossing area; route remains schematic,RECREATION_2D,Subtle ambience only; keep VO clear and duck BGM manually in CapCut; no auto-duck or auto-download.
+00:20-00:25,D05,Archival/Data Card,Reveal cards one by one,Eastern theater locator,RESEARCH_NEEDED,Soft paper transition; keep SFX below VO and duck BGM manually in CapCut; no auto-duck or auto-download.
+00:25-00:30,H06,2D Scene,Pull back to wide map,East Pakistan and Dhaka overview,RECREATION_2D,Subtle ambience only; keep VO clear and duck BGM manually in CapCut; no auto-duck or auto-download.
+00:30-00:35,C07,2D Scene,Dissolve ballot to chamber,Pakistan's two wings; election year 1970 [VERIFY],RECREATION_2D,Subtle ambience only; keep VO clear and duck BGM manually in CapCut; no auto-duck or auto-download.
+00:35-00:40,M08,Map Animation,Pan across both wings,"Label East Pakistan, India, West Pakistan",RECREATION_2D,Restrained map whoosh at transition; manually duck BGM under VO in CapCut; no auto-duck or auto-download.
+00:40-00:45,D09,Archival/Data Card,Type-on title,Election year and majority [VERIFY] against official results,RESEARCH_NEEDED,Soft paper transition; keep SFX below VO and duck BGM manually in CapCut; no auto-duck or auto-download.
+00:45-00:50,2D10,2D Scene,Slow pullback,Dhaka and Islamabad locator,RECREATION_2D,Subtle ambience only; keep VO clear and duck BGM manually in CapCut; no auto-duck or auto-download.
+00:50-00:55,M11,Map Animation,Gentle paper parallax,Mark East Pakistan; no disputed internal borders,RECREATION_2D,Restrained map whoosh at transition; manually duck BGM under VO in CapCut; no auto-duck or auto-download.
+00:55-01:00,C12,2D Scene,Fade from dusk to dark,Dhaka locator; March 1971 chronology [VERIFY],RECREATION_2D,Subtle ambience only; keep VO clear and duck BGM manually in CapCut; no auto-duck or auto-download.
