@@ -173,7 +173,10 @@ def assemble(
     silent: bool = False,
     scene_count: int = SCENE_COUNT,
     motion: str = "off",
+    duration_limit: float | None = None,
 ) -> None:
+    if duration_limit is not None and duration_limit <= 0:
+        raise AssemblyError("--duration must be greater than zero.")
     if silent and (voiceover is not None or video_audio is not None):
         raise AssemblyError("Silent preview cannot be combined with an audio source.")
     if voiceover is not None and video_audio is not None:
@@ -197,18 +200,22 @@ def assemble(
     with tempfile.TemporaryDirectory(prefix="doc-assemble-") as temp_dir:
         if video_audio is not None:
             audio_input = Path(temp_dir) / "extracted_audio.wav"
-            subprocess.run(
-                [
-                    ffmpeg,
-                    "-hide_banner",
-                    "-loglevel",
-                    "error",
-                    "-y",
-                    "-i",
-                    str(video_audio),
-                    "-map",
-                    "0:a:0",
-                    "-vn",
+            extraction_command = [
+                ffmpeg,
+                "-hide_banner",
+                "-loglevel",
+                "error",
+                "-y",
+                "-i",
+                str(video_audio),
+                "-map",
+                "0:a:0",
+                "-vn",
+            ]
+            if duration_limit is not None:
+                extraction_command.extend(("-t", f"{duration_limit:.3f}"))
+            extraction_command.extend(
+                (
                     "-ac",
                     "2",
                     "-ar",
@@ -216,14 +223,20 @@ def assemble(
                     "-c:a",
                     "pcm_s16le",
                     str(audio_input),
-                ],
-                check=True,
+                )
             )
+            subprocess.run(extraction_command, check=True)
 
         visual_end = cues[-1].end
         total_duration = visual_end
         if audio_input is not None:
             total_duration = max(probe_duration(ffprobe, audio_input), visual_end)
+        if duration_limit is not None:
+            if duration_limit + 0.001 < visual_end:
+                raise AssemblyError(
+                    "--duration cannot be shorter than the selected scene timeline."
+                )
+            total_duration = min(total_duration, duration_limit)
         concat_path = Path(temp_dir) / "scenes.ffconcat"
         write_concat_file(concat_path, images, cues, total_duration)
         command = [
@@ -300,6 +313,17 @@ def main() -> int:
         default="off",
         help="Optional still-image motion; default is off.",
     )
+    parser.add_argument(
+        "--scene-count",
+        type=int,
+        default=SCENE_COUNT,
+        help="Number of numbered images and SRT cues to assemble (default: 180).",
+    )
+    parser.add_argument(
+        "--duration",
+        type=float,
+        help="Optional output-duration cap in seconds.",
+    )
     parser.add_argument("--captions", type=Path)
     parser.add_argument("--images-dir", type=Path)
     parser.add_argument(
@@ -336,6 +360,9 @@ def main() -> int:
             voiceover = DEFAULT_PACKAGE / "vo.mp3"
         if args.silent_preview and (voiceover is not None or args.video_audio is not None):
             raise AssemblyError("--silent-preview cannot be combined with an audio source.")
+        scene_count = 12 if args.silent_preview else args.scene_count
+        if scene_count <= 0:
+            raise AssemblyError("--scene-count must be greater than zero.")
         assemble(
             voiceover,
             captions,
@@ -345,8 +372,9 @@ def main() -> int:
             args.ffprobe,
             video_audio=args.video_audio,
             silent=args.silent_preview,
-            scene_count=12 if args.silent_preview else SCENE_COUNT,
+            scene_count=scene_count,
             motion=args.motion,
+            duration_limit=args.duration,
         )
     except (OSError, subprocess.CalledProcessError, AssemblyError) as error:
         print(f"error: {error}", file=sys.stderr)
