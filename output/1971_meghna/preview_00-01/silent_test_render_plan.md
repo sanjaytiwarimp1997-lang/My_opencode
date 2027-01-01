@@ -1,6 +1,6 @@
 # Silent 00:00–01:00 layout preview
 
-This preview covers scenes 001–012 only. It has no narration audio. Add 12 generated or placeholder stills as `images/001.png` through `images/012.png` beside this plan before rendering. Keep the 16:9 composition clear of the lower caption-safe area.
+This preview covers scenes 001–012 only and has no narration audio. The placeholder generator creates 12 labeled 1920×1080 PNG slates as `images/001.png` through `images/012.png`; each shows its scene number, Marcus marker, timecode, and `[VERIFY]` where the marker row calls for it. These are layout cards, not documentary artwork.
 
 ## Timeline
 
@@ -10,19 +10,13 @@ This preview covers scenes 001–012 only. It has no narration audio. Add 12 gen
 - No VO or other audio is mapped.
 - `image_prompts.txt` contains the scene-matched 2D prompts; `marcus_markers.csv` contains the corresponding visual and map cues.
 
-## Render command
+## Render commands
 
-Run from the repository root after adding the 12 stills:
+Run from the repository root:
 
 ```sh
-ffmpeg -hide_banner -y \
-  -f concat -safe 0 -i output/1971_meghna/preview_00-01/silent_images.ffconcat \
-  -i output/1971_meghna/preview_00-01/captions.srt \
-  -map 0:v:0 -map 1:s:0 -an \
-  -vf "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p" \
-  -t 60 -c:v libx264 -preset medium -crf 20 -c:s mov_text \
-  -movflags +faststart \
-  output/1971_meghna/preview_00-01/silent_preview.mp4
+python scripts/generate_preview_placeholders.py
+python scripts/auto_assemble.py --silent-preview
 ```
 
-The MP4 is not rendered yet because the scene PNGs have not been generated. This plan intentionally uses dummy/silent timing so the visual layout and subtitle safe area can be reviewed before final voiceover.
+The 12 labeled placeholder PNGs and a silent 60-second `silent_preview.mp4` are generated in this folder. The MP4 is 1920×1080 with a selectable Hindi subtitle stream and no audio stream. Replace the placeholder PNGs with generated artwork and rerun the same commands to review the intended visual layout before recording final voiceover.
