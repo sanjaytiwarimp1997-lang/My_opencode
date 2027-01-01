@@ -1,6 +1,6 @@
 # Silent 00:00–01:00 layout preview
 
-This preview covers scenes 001–012 only and has no narration audio. The placeholder generator creates 12 labeled 1920×1080 PNG slates as `images/001.png` through `images/012.png`; each shows its scene number, Marcus marker, timecode, and `[VERIFY]` where the marker row calls for it. These are layout cards, not documentary artwork.
+This preview covers scenes 001–012 only and has no narration audio. `generate_preview_images.py` reads the scene image prompts and marker CSV to draw original, scene-specific 1920×1080 vector illustrations as `images/001.png` through `images/012.png`. These are editorial recreations, not archival footage or authoritative historical maps.
 
 ## Timeline
 
@@ -14,11 +14,11 @@ This preview covers scenes 001–012 only and has no narration audio. The placeh
 
 ## Render commands
 
-Run from the repository root:
+Regenerate the original 2D illustrations and the silent preview from the repository root:
 
 ```sh
-python scripts/generate_preview_placeholders.py
+python scripts/generate_preview_images.py
 python scripts/auto_assemble.py --silent-preview
 ```
 
-The 12 labeled placeholder PNGs and a silent 60-second `silent_preview.mp4` are generated in this folder. The MP4 is 1920×1080 with a selectable Hindi subtitle stream and no audio stream. Replace the placeholder PNGs with generated artwork and rerun the same commands to review the intended visual layout before recording final voiceover.
+The images use schematic maps where needed and include `[VERIFY]` markers for unverified map cues. The existing `silent_preview.mp4` remains the earlier placeholder-card reference; the real-illustration, CapCut-synced render is output separately as `sync_test_capcut.mp4`. The silent preview has a selectable Hindi subtitle stream and no audio stream.
