@@ -49,6 +49,8 @@ class Scene:
     prompt: str
     motion: str
     map_cue: str
+    visual_tier: str
+    sfx_cue: str
 
 
 def parse_time(value: str) -> int:
@@ -112,6 +114,32 @@ def parse_visual_cell(value: str) -> tuple[str, str]:
     return value.strip(), value.strip()
 
 
+def infer_visual_tier(visual_type: str, prompt: str) -> str:
+    if "ARCHIVE_CLIP" in f"{visual_type} {prompt}".upper():
+        return "ARCHIVE_CLIP"
+    if normalize_header(visual_type) == normalize_header("Archival/Data Card"):
+        return "RESEARCH_NEEDED"
+    return "RECREATION_2D"
+
+
+def sfx_cue_for(visual_type: str) -> str:
+    visual_type_key = normalize_header(visual_type)
+    if visual_type_key == normalize_header("Map Animation"):
+        return (
+            "Restrained map whoosh at transition; manually duck BGM under VO in "
+            "CapCut; no auto-duck or auto-download."
+        )
+    if visual_type_key == normalize_header("Archival/Data Card"):
+        return (
+            "Soft paper transition; keep SFX below VO and duck BGM manually in "
+            "CapCut; no auto-duck or auto-download."
+        )
+    return (
+        "Subtle ambience only; keep VO clear and duck BGM manually in CapCut; "
+        "no auto-duck or auto-download."
+    )
+
+
 def load_scenes(source: Path) -> list[Scene]:
     if not source.is_file():
         raise PackageError(
@@ -144,6 +172,7 @@ def load_scenes(source: Path) -> list[Scene]:
     map_index = find_column(
         headers, ("Map Animation Cue", "Map Cue", "Map Animation")
     )
+    visual_tier_index = find_column(headers, ("visual_tier", "Visual Tier"))
 
     missing = [
         name
@@ -197,6 +226,19 @@ def load_scenes(source: Path) -> list[Scene]:
             raise PackageError(f"Missing image prompt in scene at {time_value}")
         if motion_index is None or not cell(row, motion_index):
             raise PackageError(f"Missing motion cue in scene at {time_value}")
+        visual_tier = (
+            cell(row, visual_tier_index).upper()
+            if visual_tier_index is not None and cell(row, visual_tier_index)
+            else infer_visual_tier(visual_type, prompt)
+        )
+        if visual_tier not in {
+            "ARCHIVE_CLIP",
+            "RESEARCH_NEEDED",
+            "RECREATION_2D",
+        }:
+            raise PackageError(
+                f"Invalid visual_tier '{visual_tier}' in scene at {time_value}."
+            )
 
         scenes.append(
             Scene(
@@ -209,6 +251,8 @@ def load_scenes(source: Path) -> list[Scene]:
                 prompt=prompt,
                 motion=cell(row, motion_index),
                 map_cue=cell(row, map_index),
+                visual_tier=visual_tier,
+                sfx_cue=sfx_cue_for(visual_type),
             )
         )
 
@@ -268,10 +312,26 @@ def write_package(scenes: list[Scene], output_dir: Path) -> None:
     ) as handle:
         writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(
-            ("Timecode", "Marcus_Marker", "Visual_Type", "Motion_Cue", "Map_Cue")
+            (
+                "Timecode",
+                "Marcus_Marker",
+                "Visual_Type",
+                "Motion_Cue",
+                "Map_Cue",
+                "visual_tier",
+                "SFX_Cue",
+            )
         )
         writer.writerows(
-            (scene.timecode, scene.marker, scene.visual_type, scene.motion, scene.map_cue)
+            (
+                scene.timecode,
+                scene.marker,
+                scene.visual_type,
+                scene.motion,
+                scene.map_cue,
+                scene.visual_tier,
+                scene.sfx_cue,
+            )
             for scene in scenes
         )
 

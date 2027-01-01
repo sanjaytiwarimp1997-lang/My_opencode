@@ -9,6 +9,8 @@ This preview covers scenes 001–012 only and has no narration audio. The placeh
 - `captions.srt` is a clean subtitle track with the exact 00:00–01:00 timing. It is embedded as a selectable subtitle stream, not burned into the image.
 - No VO or other audio is mapped.
 - `image_prompts.txt` contains the scene-matched 2D prompts; `marcus_markers.csv` contains the corresponding visual and map cues.
+- Marker rows include `visual_tier` (`ARCHIVE_CLIP`, `RESEARCH_NEEDED`, or `RECREATION_2D`) and `SFX_Cue`. SFX entries are manual CapCut suggestions only; Python does not download assets or duck audio.
+- The default image treatment is static. `--motion kenburns` is an optional slow still-image zoom; default `--motion off` preserves the source frame.
 
 ## Render commands
 

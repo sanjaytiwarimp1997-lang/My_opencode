@@ -135,6 +135,33 @@ def write_concat_file(path: Path, images: list[Path], cues: list[Cue], duration:
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
+def video_filter(cues: list[Cue], motion: str) -> str:
+    filters = [
+        f"scale={WIDTH}:{HEIGHT}:force_original_aspect_ratio=increase",
+        f"crop={WIDTH}:{HEIGHT}",
+        f"fps={FPS}",
+    ]
+    if motion == "kenburns":
+        for index, cue in enumerate(cues):
+            if abs((cue.end - cue.start) - 5.0) > 0.001:
+                raise AssemblyError(
+                    "--motion kenburns requires exact five-second scene cues."
+                )
+            if index and abs(cue.start - cues[index - 1].end) > 0.001:
+                raise AssemblyError(
+                    "--motion kenburns requires contiguous five-second scene cues."
+                )
+        filters.append(
+            "zoompan=z='1+0.08*mod(on,150)/149':"
+            "x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
+            f"d=1:s={WIDTH}x{HEIGHT}:fps={FPS}"
+        )
+    elif motion != "off":
+        raise AssemblyError(f"Unsupported motion mode: {motion}")
+    filters.append("format=yuv420p")
+    return ",".join(filters)
+
+
 def assemble(
     voiceover: Path | None,
     captions: Path,
@@ -145,6 +172,7 @@ def assemble(
     video_audio: Path | None = None,
     silent: bool = False,
     scene_count: int = SCENE_COUNT,
+    motion: str = "off",
 ) -> None:
     if silent and (voiceover is not None or video_audio is not None):
         raise AssemblyError("Silent preview cannot be combined with an audio source.")
@@ -225,10 +253,7 @@ def assemble(
                 "-map",
                 f"{captions_input_index}:s:0",
                 "-vf",
-                (
-                    f"scale={WIDTH}:{HEIGHT}:force_original_aspect_ratio=increase,"
-                    f"crop={WIDTH}:{HEIGHT},fps={FPS},format=yuv420p"
-                ),
+                video_filter(cues, motion),
                 "-t",
                 f"{total_duration:.3f}",
                 "-c:v",
@@ -268,6 +293,12 @@ def main() -> int:
         "--silent-preview",
         action="store_true",
         help="Render the 12-scene 00:00-01:00 preview with no audio.",
+    )
+    parser.add_argument(
+        "--motion",
+        choices=("off", "kenburns"),
+        default="off",
+        help="Optional still-image motion; default is off.",
     )
     parser.add_argument("--captions", type=Path)
     parser.add_argument("--images-dir", type=Path)
@@ -315,6 +346,7 @@ def main() -> int:
             video_audio=args.video_audio,
             silent=args.silent_preview,
             scene_count=12 if args.silent_preview else SCENE_COUNT,
+            motion=args.motion,
         )
     except (OSError, subprocess.CalledProcessError, AssemblyError) as error:
         print(f"error: {error}", file=sys.stderr)
