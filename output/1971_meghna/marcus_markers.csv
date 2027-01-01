@@ -1,0 +1,181 @@
+Timecode,Marcus_Marker,Visual_Type,Motion_Cue,Map_Cue
+00:00-00:05,H01,2D Scene,Slow push toward skyline,South Asia zoom to Dhaka; label date
+00:05-00:10,M02,Map Animation,Gentle zoom to river,Locate Meghna relative to Dhaka; schematic
+00:10-00:15,2D03,2D Scene,Parallax across river layers,Meghna banks and Dhaka direction
+00:15-00:20,H04,2D Scene,Slow overhead push,Meghna crossing area; route remains schematic
+00:20-00:25,D05,Archival/Data Card,Reveal cards one by one,Eastern theater locator
+00:25-00:30,H06,2D Scene,Pull back to wide map,East Pakistan and Dhaka overview
+00:30-00:35,C07,2D Scene,Dissolve ballot to chamber,Pakistan's two wings; label 1970
+00:35-00:40,M08,Map Animation,Pan across both wings,"Label East Pakistan, India, West Pakistan"
+00:40-00:45,D09,Archival/Data Card,Type-on title,Election context locator: Dhaka
+00:45-00:50,2D10,2D Scene,Slow pullback,Dhaka and Islamabad locator
+00:50-00:55,M11,Map Animation,Gentle paper parallax,Mark East Pakistan; no disputed internal borders
+00:55-01:00,C12,2D Scene,Fade from dusk to dark,Dhaka locator; March 1971
+01:00-01:05,D13,Archival/Data Card,Date fades in,Dhaka; date 25 March 1971
+01:05-01:10,2D14,2D Scene,Slow lateral pan,Dhaka locator; avoid unsourced site pins
+01:10-01:15,D15,Archival/Data Card,Hold for reading,East Pakistan locator
+01:15-01:20,M16,Map Animation,Markers appear gradually,Locations only after source verification
+01:20-01:25,2D17,2D Scene,Subtle layered parallax,East Pakistan overview; no invented unit route
+01:25-01:30,D18,Archival/Data Card,Timeline line draws,East Pakistan timeline locator
+01:30-01:35,M19,Map Animation,Arrows move slowly,East Pakistan to neighboring Indian states; no exact routes
+01:35-01:40,D20,Archival/Data Card,Fade in source labels,Border-region locator
+01:40-01:45,2D21,2D Scene,Slow pan across camp,Broad India-Bangladesh border region
+01:45-01:50,D22,Archival/Data Card,Documents layer in,India and East Pakistan overview
+01:50-01:55,M23,Map Animation,Soft highlight along border,Broad border only; no operational route
+01:55-02:00,C24,2D Scene,Paper-turn transition,Two-front overview
+02:00-02:05,D25,Archival/Data Card,Date card settles,Western India locator; verify target list
+02:05-02:10,M26,Map Animation,Split-screen reveal,Western and eastern theaters
+02:10-02:15,D27,Archival/Data Card,Timeline points connect,East Pakistan highlighted
+02:15-02:20,M28,Map Animation,Arrows draw separately,Add named axes only from official maps
+02:20-02:25,2D29,2D Scene,Gentle pan across map,East Pakistan locator; no exact route
+02:25-02:30,D30,Archival/Data Card,Three panels reveal,East Pakistan overview
+02:30-02:35,M31,Map Animation,Slow zoom into delta,Label major rivers only after map review
+02:35-02:40,2D32,2D Scene,Road-to-river pan,Schematic corridor; no exact site
+02:40-02:45,D33,Archival/Data Card,Flat map rises into relief,"Route marked schematic, not to scale"
+02:45-02:50,M34,Map Animation,Route lines reveal gradually,Dhaka and Meghna; verify each crossing
+02:50-02:55,2D35,2D Scene,Slow tracking along convoy,"Rear area to eastern front, schematic"
+02:55-03:00,C36,2D Scene,Push toward water,Meghna basin overview
+03:00-03:05,M37,Map Animation,Zoom toward channel,Meghna; no unsupported width
+03:05-03:10,D38,Archival/Data Card,Hold on source field,Meghna locator
+03:10-03:15,2D39,2D Scene,Slow dolly toward ferry,Crossing zone schematic
+03:15-03:20,M40,Map Animation,Route draws then pauses,"Meghna to Dhaka, mark as analytical thesis"
+03:20-03:25,D41,Archival/Data Card,Text appears line by line,Meghna-Dhaka corridor
+03:25-03:30,2D42,2D Scene,Close pan over equipment,Riverbank approach schematic
+03:30-03:35,M43,Map Animation,Command-area highlight,Verify boundary against official map
+03:35-03:40,D44,Archival/Data Card,Source cards stack,Eastern theater locator
+03:40-03:45,2D45,2D Scene,Slow push to map,Eastern theater; command context
+03:45-03:50,D46,Archival/Data Card,Folders slide into view,None
+03:50-03:55,M47,Map Animation,Zoom to locator,Verify exact crossing point and label
+03:55-04:00,C48,2D Scene,Push then dissolve,Meghna crossing area
+04:00-04:05,C49,2D Scene,Slow track beside convoy,Schematic approach to Meghna
+04:05-04:10,M50,Map Animation,Junction markers appear,Identify only verified road junctions
+04:10-04:15,D51,Archival/Data Card,Ledger pages turn,Eastern theater locator
+04:15-04:20,2D52,2D Scene,Equipment layers move slowly,River staging area schematic
+04:20-04:25,M53,Map Animation,Link line draws across river,Meghna banks; no exact route
+04:25-04:30,D54,Archival/Data Card,Factors reveal one by one,Eastern theater inset
+04:30-04:35,2D55,2D Scene,Slow lateral pan,Road terminus and Meghna
+04:35-04:40,M56,Map Animation,Clouds drift subtly,"Meghna basin, weather overlay unverified"
+04:40-04:45,D57,Archival/Data Card,Hold on blank data fields,Meghna locator
+04:45-04:50,2D58,2D Scene,Slow pan across three forms,Crossing zone schematic
+04:50-04:55,M59,Map Animation,Route advances in two stages,"Meghna to far bank, then onward"
+04:55-05:00,H60,2D Scene,Slow reveal beyond bank,Bridgehead schematic
+05:00-05:05,M61,Map Animation,Markers appear with labels withheld,Add units only after source check
+05:05-05:10,D62,Archival/Data Card,Text settles over map,Confirm axis from official history
+05:10-05:15,2D63,2D Scene,Foreground-to-background pan,Broad route toward Dhaka
+05:15-05:20,M64,Map Animation,Slow zoom and hold,Mark Bhairab Bazar; verify exact crossing
+05:20-05:25,D65,Archival/Data Card,Empty fields remain visible,Map pin marked provisional
+05:25-05:30,2D66,2D Scene,Slow forward track,Approach route schematic
+05:30-05:35,M67,Map Animation,Dotted lines fade in,No exact routes without source
+05:35-05:40,D68,Archival/Data Card,Notes come into focus,None
+05:40-05:45,2D69,2D Scene,Aircraft move slowly across sky,Eastern theater airlift locator
+05:45-05:50,D70,Archival/Data Card,Hold with source label,No invented flight path
+05:50-05:55,M71,Map Animation,Defense rings fade in,Do not imply exact unit placement
+05:55-06:00,2D72,2D Scene,Gentle multi-layer parallax,Meghna-Dhaka corridor
+06:00-06:05,D73,Archival/Data Card,Three labels appear separately,Dhaka locator
+06:05-06:10,M74,Map Animation,Arrows move gradually,"Show strategic direction, not exact unit paths"
+06:10-06:15,2D75,2D Scene,Slow pan along crates,Rear supply route schematic
+06:15-06:20,D76,Archival/Data Card,Page turns and holds,None
+06:20-06:25,M77,Map Animation,Route appears in two segments,"Meghna to Dhaka, thesis not conclusion"
+06:25-06:30,2D78,2D Scene,Slow push toward far bank,Bridgehead marked illustrative
+06:30-06:35,D79,Archival/Data Card,Page edges reveal,None
+06:35-06:40,M80,Map Animation,Icons move carefully across,Show river crossing; no exact counts
+06:40-06:45,D81,Archival/Data Card,Date field remains blank,Meghna locator
+06:45-06:50,2D82,2D Scene,"Rotor motion, restrained",River crossing arrow; verify landing area
+06:50-06:55,M83,Map Animation,"Icons connect, then hold","Label “airborne bridgehead”, schematic"
+06:55-07:00,D84,Archival/Data Card,Claim fades to question,Meghna-Dhaka overview
+07:00-07:05,2D85,2D Scene,Slow side pan; no weapon closeups,Bridgehead toward inland route
+07:05-07:10,M86,Map Animation,Route line extends inland,"Meghna to Dhaka, no mileage"
+07:10-07:15,D87,Archival/Data Card,Panels reveal sequentially,Eastern theater locator
+07:15-07:20,2D88,2D Scene,Gentle pan across junction,Generic corridor; no exact place
+07:20-07:25,M89,Map Animation,Route draws with stops,"Meghna and Dhaka, schematic"
+07:25-07:30,D90,Archival/Data Card,Pages align on timeline,None
+07:30-07:35,2D91,2D Scene,Slow push toward skyline,Dhaka marker; label as interpretation
+07:35-07:40,M92,Map Animation,Two nodes appear,Avoid exact headquarters unless sourced
+07:40-07:45,D93,Archival/Data Card,"Document settles, no fake signature",Dhaka locator
+07:45-07:50,2D94,2D Scene,Cards separate into layers,Eastern theater overview
+07:50-07:55,M95,Map Animation,Nodes connect one by one,Meghna-Dhaka line and date
+07:55-08:00,C96,2D Scene,Slow push into folder,Hold on Meghna
+08:00-08:05,C97,2D Scene,Slow push toward river,Meghna basin
+08:05-08:10,D98,Archival/Data Card,Two labels appear,Eastern theater overview
+08:10-08:15,M99,Map Animation,Animate routes separately,Verify each axis before labeling
+08:15-08:20,D100,Archival/Data Card,Pins remain unfilled,No unsourced placements
+08:20-08:25,2D101,2D Scene,Slow pan across objects,Meghna crossing
+08:25-08:30,M102,Map Animation,Marker gently pulses,Verify boundary on official map
+08:30-08:35,D103,Archival/Data Card,Source field highlights,No exact route absent map
+08:35-08:40,2D104,2D Scene,Slow push toward map,Eastern theater only
+08:40-08:45,D105,Archival/Data Card,Source cards align,None
+08:45-08:50,M106,Map Animation,Zoom and hold,Verify actual crossing point
+08:50-08:55,D107,Archival/Data Card,Checklist builds line by line,Meghna locator
+08:55-09:00,2D108,2D Scene,Helicopters move slowly,Crossing route provisional
+09:00-09:05,M109,Map Animation,Route pauses at nodes,Do not add unsourced town sequence
+09:05-09:10,D110,Archival/Data Card,Factors appear sequentially,Eastern theater inset
+09:10-09:15,2D111,2D Scene,"Water shimmer, slow pan",Weather overlay unverified
+09:15-09:20,D112,Archival/Data Card,Hold for reading,Meghna region
+09:20-09:25,M113,Map Animation,Route extends gradually,Label only verified locations
+09:25-09:30,2D114,2D Scene,Respectful slow pan,Broad route only
+09:30-09:35,D115,Archival/Data Card,Source labels fade in,East Pakistan locator
+09:35-09:40,M116,Map Animation,Arrows converge slowly,Broad directions only
+09:40-09:45,D117,Archival/Data Card,Factors appear separately,Dhaka locator
+09:45-09:50,2D118,2D Scene,Slow pan across skyline,"Dhaka map, dates require source"
+09:50-09:55,D119,Archival/Data Card,Document reveal,Dhaka ceremony location
+09:55-10:00,M120,Map Animation,Names appear beside map,"Dhaka, 16 December 1971"
+10:00-10:05,H121,2D Scene,Document fades into map,Dhaka and East Pakistan
+10:05-10:10,D122,Archival/Data Card,Hold with warning label,None
+10:10-10:15,M123,Map Animation,Citation strip slides in,East Pakistan locator
+10:15-10:20,2D124,2D Scene,Three layers settle,Meghna-Dhaka corridor
+10:20-10:25,D125,Archival/Data Card,Text appears in two beats,Meghna and Dhaka
+10:25-10:30,M126,Map Animation,Nodes illuminate,No exact timing without records
+10:30-10:35,D127,Archival/Data Card,Columns align,None
+10:35-10:40,2D128,2D Scene,Slow crossfade,South Asia locator
+10:40-10:45,D129,Archival/Data Card,Citation field highlights,South Asia overview
+10:45-10:50,M130,Map Animation,Timeline splits into two,Dhaka locator
+10:50-10:55,D131,Archival/Data Card,Symbols separate,None
+10:55-11:00,2D132,2D Scene,Flag moves gently,East Pakistan transforms to Bangladesh
+11:00-11:05,D133,Archival/Data Card,Dates appear only after verification,Bangladesh locator
+11:05-11:10,M134,Map Animation,Split screen holds,Label “1971” and “present”
+11:10-11:15,2D135,2D Scene,Slow pullback,Present-day Meghna locator
+11:15-11:20,D136,Archival/Data Card,Two panels slide apart,Keep maps separate
+11:20-11:25,M137,Map Animation,Historic layer fades independently,No inferred alignment
+11:25-11:30,2D138,2D Scene,Slow orbit over sources,Archive context locator
+11:30-11:35,D139,Archival/Data Card,Stamp appears briefly,None
+11:35-11:40,M140,Map Animation,Nodes connect carefully,Meghna-Dhaka corridor
+11:40-11:45,2D141,2D Scene,Three layers rise,Eastern theater overview
+11:45-11:50,D142,Archival/Data Card,Text settles and holds,Meghna-Dhaka line
+11:50-11:55,M143,Map Animation,Slow regional pullback,"Bangladesh, India, Pakistan"
+11:55-12:00,C144,2D Scene,Slow dissolve,Dhaka and Meghna locator
+12:00-12:05,C145,2D Scene,Slow push toward document,Dhaka; 16 December 1971
+12:05-12:10,D146,Archival/Data Card,Document page settles,Dhaka locator
+12:10-12:15,M147,Map Animation,Boundary transition,Label Bangladesh and India
+12:15-12:20,2D148,2D Scene,Slow pullback,Bangladesh locator
+12:20-12:25,D149,Archival/Data Card,Text reveals and holds,Meghna-Dhaka locator
+12:25-12:30,M150,Map Animation,Route line pauses,Label as hypothesis
+12:30-12:35,D151,Archival/Data Card,Four cards balance,Eastern theater locator
+12:35-12:40,2D152,2D Scene,Gentle layered pan,Meghna region
+12:40-12:45,M153,Map Animation,Side-by-side transition,Label present geography
+12:45-12:50,D154,Archival/Data Card,Panels move apart,Separate map layers
+12:50-12:55,2D155,2D Scene,Soft light flicker,Bangladesh locator
+12:55-13:00,D156,Archival/Data Card,Source field highlights,None
+13:00-13:05,M157,Map Animation,Borders settle neutrally,Label present-day countries
+13:05-13:10,D158,Archival/Data Card,Warning label fades in,Separate maps
+13:10-13:15,2D159,2D Scene,Slow overhead move,Meghna corridor
+13:15-13:20,M160,Map Animation,Icons connect sequentially,"Meghna crossing, schematic"
+13:20-13:25,D161,Archival/Data Card,Checkmarks appear only as placeholders,None
+13:25-13:30,2D162,2D Scene,Scales settle level,Meghna route inset
+13:30-13:35,D163,Archival/Data Card,Words separate,Meghna-Dhaka line
+13:35-13:40,M164,Map Animation,Route draws in stages,Verify named places
+13:40-13:45,2D165,2D Scene,Gentle orbit then settle,Eastern theater
+13:45-13:50,D166,Archival/Data Card,Slow push to citation marks,None
+13:50-13:55,M167,Map Animation,Timeline slides backward,Meghna and Dhaka
+13:55-14:00,D168,Archival/Data Card,Three panels appear,East Pakistan locator
+14:00-14:05,2D169,2D Scene,Compass turns then stops,Bangladesh and region
+14:05-14:10,M170,Map Animation,Rivers illuminate gradually,Meghna basin
+14:10-14:15,D171,Archival/Data Card,Four symbols appear,Eastern theater locator
+14:15-14:20,2D172,2D Scene,Slow pullback,Bangladesh locator
+14:20-14:25,D173,Archival/Data Card,"Fields appear, no figures",No invented totals
+14:25-14:30,M174,Map Animation,Gentle highlight,"Bangladesh, India, Pakistan"
+14:30-14:35,2D175,2D Scene,Slow push along route,Meghna-Dhaka corridor
+14:35-14:40,D176,Archival/Data Card,Clauses reveal sequentially,River route remains schematic
+14:40-14:45,M177,Map Animation,Arrow advances then pauses,Meghna crossing toward Dhaka
+14:45-14:50,2D178,2D Scene,Gentle zoom toward source notes,Meghna locator
+14:50-14:55,H179,2D Scene,Slow pullback,Eastern theater overview
+14:55-15:00,C180,2D Scene,"Route fades, hold, dissolve",End on Meghna-Dhaka route
